@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: map2-agents-runner
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
